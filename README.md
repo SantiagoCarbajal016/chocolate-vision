@@ -22,6 +22,12 @@ Our team built an AI-assisted chocolate recognition and box-tracking application
 
 These are team project results, not claims of individual contribution. See the [recognition README](https://github.com/Zookerman3/AI_Chocolation#readme) and [camera handoff](https://github.com/Zookerman3/AI_Chocolation/blob/main/docs/camera-assist-handoff.md) for methodology and limitations.
 
+## Screenshots
+
+![AI Chocolation tablet box workflow](assets/recognition-app.png)
+
+![Case Notes production analytics dashboard](assets/analytics-dashboard.png)
+
 ## Project links
 
 - [Recognition source](https://github.com/Zookerman3/AI_Chocolation) · [Live recognition application](https://ai-chocolation.vercel.app/)
